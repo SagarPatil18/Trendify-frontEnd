@@ -53,12 +53,12 @@ function Login({ setIsLoggedIn }) {
   return (
     <div
       className="d-flex justify-content-center align-items-center"
-      style={{ height: "100vh", backgroundColor: "#f0f0f0" }}
+      style={{ height: "100vh", backgroundColor: "#8d6666ff" }}
     >
       <form
         onSubmit={handleSubmit}
         className="p-4 rounded"
-        style={{ backgroundColor: "#fff", width: "350px" }}
+        style={{ backgroundColor: "#9e8383ff", width: "350px" }}
       >
         <h2 className="mb-3 text-center">{isSignUp ? "Sign Up" : "Sign In"}</h2>
         {error && <p className="text-danger">{error}</p>}

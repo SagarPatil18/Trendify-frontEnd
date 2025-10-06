@@ -22,12 +22,12 @@ const Contact = () => {
   return (
     <div
       style={{
-        maxWidth: 500,
+        maxWidth: 600,
         margin: "40px auto",
         padding: 20,
-        border: "1px solid #ddd",
+        border: "1px solid #ca5555ff",
         borderRadius: 8,
-        backgroundColor: "#fff",
+        backgroundColor: "#e94e4eff",
       }}
     >
       <h2>Contact Us</h2>
@@ -74,10 +74,14 @@ const Contact = () => {
             type="submit"
             style={{
               padding: "10px 20px",
-              background: "#007bff",
+              background: "#858618ff",
               color: "#fff",
               border: "none",
               borderRadius: 4,
+              alignItems: "center",
+              justifyContent: "center",
+              display: "flex",
+              cursor: "pointer",
             }}
           >
             Send Message

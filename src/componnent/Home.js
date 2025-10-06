@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 //  import Items from './componnent/Items';
-import backimg from "../assets/BackImg.png"; 
+// import backimg from "../assets/BackImg.png"; 
 
 function Home() {
   return (
@@ -9,11 +9,11 @@ function Home() {
       <div className="container-fluid d-flex flex-column justify-content-center align-items-start"  style={{
           // backgroundImage: `url(${backimg})`,
           backgroundSize: "cover",
-          // backgroundPosition: "center",
+          backgroundPosition: "center",
           height: "88vh",
-          marginTop: "0px",
-          backgroundColor: "#4e9797eb",
-          color: "#000000eb",
+          marginTop: "1px",
+          backgroundColor: "#ffffffeb",
+          color: "#0a0909eb",
           paddingLeft: "5%",
         }}>
         <h1

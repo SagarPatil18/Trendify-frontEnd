@@ -1,7 +1,8 @@
 import React from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import Logo from "../assets/TrendyFy.png";
 import cart from "../assets/Cart.png";
+import "./Style.css";
 
 function Navbar({ handleSearch, cartItems, isLoggedIn, setIsLoggedIn }) {
   const navigate = useNavigate();
@@ -20,12 +21,12 @@ function Navbar({ handleSearch, cartItems, isLoggedIn, setIsLoggedIn }) {
   };
 
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark" style={{ backgroundColor: "#283737eb" }}>
+    <nav className="navbar navbar-expand-lg navbar-dark" style={{ backgroundColor: "#ffffffeb", color: "#000000eb", padding: "10px 20px" }}>
       <div className="container-fluid d-flex justify-content-between align-items-center">
         {/* Logo */}
-        <Link className="navbar-brand d-flex align-items-center" to="/">
+        <NavLink className="navbar-brand d-flex align-items-center" to="/">
           <img src={Logo} alt="Logo" width="60" height="60" />
-        </Link>
+        </NavLink>
 
         {/* Toggle button for mobile */}
         <button
@@ -43,10 +44,10 @@ function Navbar({ handleSearch, cartItems, isLoggedIn, setIsLoggedIn }) {
         <div className="collapse navbar-collapse" id="navbarSupportedContent">
           <ul className="navbar-nav d-flex align-items-center justify-content-evenly w-100 mb-2 mb-lg-0">
             <li className="nav-item">
-              <Link className="nav-link active" to="/">Home</Link>
+              <NavLink className="nav-link active" to="/" style={{color: "black"}}>Home</NavLink>
             </li>
             <li className="nav-item">
-              <Link className="nav-link active" to="/contact">Contact</Link>
+              <NavLink className="nav-link active" to="/contact" style={{color: "black"}}>Contact</NavLink>
             </li>
 
             {/* Search */}
@@ -62,7 +63,7 @@ function Navbar({ handleSearch, cartItems, isLoggedIn, setIsLoggedIn }) {
 
             {/* Cart */}
             <li className="nav-item ms-3">
-              <Link className="nav-link d-flex align-items-center" to="/cart">
+              <NavLink className="nav-link d-flex align-items-center" to="/cart">
                 <div style={{ position: "relative" }}>
                   <img src={cart} alt="Cart" width="40" height="40" />
                   <span
@@ -82,7 +83,7 @@ function Navbar({ handleSearch, cartItems, isLoggedIn, setIsLoggedIn }) {
                   </span>
                 </div>
                 <span className="ms-1">Cart</span>
-              </Link>
+              </NavLink>
             </li>
 
             {/* Logout */}

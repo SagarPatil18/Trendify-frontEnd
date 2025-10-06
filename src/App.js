@@ -8,6 +8,7 @@ import Home from "./componnent/Home";
 import Contact from "./componnent/Contact";
 import Cart from "./componnent/Cart";
 import Login from "./componnent/Login";
+import Shop from "./componnent/Shop"; // ✅ imported
 
 function App() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -87,6 +88,8 @@ function App() {
               path="cart"
               element={<Cart cartItems={cartItems} removeFromCart={removeFromCart} />}
             />
+            {/* ✅ Product Details Route */}
+            <Route path="product/:id" element={<Shop addToCart={addToCart} />} />
           </Route>
         </Route>
 

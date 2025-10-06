@@ -1,0 +1,16 @@
+.nav-link {
+  text-decoration: none;
+  color: #000; /* normal link color */
+  padding-bottom: 2px;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #007bff;
+}
+
+.active-link {
+  text-decoration: underline; /* underline the active page */
+  font-weight: bold; /* optional */
+  color: #007bff; /* optional color */
+}

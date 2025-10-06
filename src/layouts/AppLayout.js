@@ -15,3 +15,4 @@ export default function AppLayout({ cartItems, handleSearch, isLoggedIn, setIsLo
     </>
   );
 }
+
